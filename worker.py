@@ -1,4 +1,4 @@
-"""Funciones que se ejecutan en los procesos trabajadores (sin librerías pesadas)."""
+"""Funciones que se ejecutan en los procesos trabajadores"""
 import time
 
 
@@ -8,7 +8,7 @@ def dormir(seg):
 
 
 def map_chunk(args):
-    """MAP: cada registro (clave, valor, denominador) -> (clave, (1, valor, denominador))."""
+    """MAP: cada registro (clave, valor, denominador)"""
     registros, work = args
     out = []
     for k, v, d in registros:
